@@ -47,17 +47,17 @@ hr {
 }
 
 /* شريط التنقل */
-nav {
+nav, .nm, .vb, .ed, .bnn, .cvbb {
     background: linear-gradient(135deg, #000000, #05628d, #17b8c4);
     padding: 15px 40px;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 30px;
+    flex-wrap: wrap;
 }
 
-/* الروابط */
-nav a {
+nav a, .nm a, .vb a, .ed a, .bnn a, .cvbb a {
     color: white;
     text-decoration: none;
     font-size: 18px;
@@ -69,12 +69,12 @@ nav a {
     cursor: pointer;
 }
 
-nav a:hover {
+nav a:hover, .nm a:hover, .vb a:hover, .ed a:hover, .bnn a:hover, .cvbb a:hover {
     background-color: rgb(0, 0, 0);
     color: #1098ce;
 }
 
-nav a.active {
+nav a.active, .nm a.active, .vb a.active, .ed a.active, .bnn a.active, .cvbb a.active {
     background-color: #FFD700;
     color: black;
 }
@@ -157,7 +157,7 @@ ruby rp {
     outline: none;
 }
 
-.terms {
+.terms, .terms-card, .terms-container {
     width: 90%;
     max-width: 1000px;
     margin: 60px auto;
@@ -167,7 +167,7 @@ ruby rp {
     box-shadow: 0 8px 20px rgb(202, 10, 10);
 }
 
-.terms h1 {
+.terms h1, .terms-card h1, .terms-header h1 {
     text-align: center;
     color: #078899;
     font-size: 40px;
@@ -176,7 +176,7 @@ ruby rp {
     border-bottom: 4px solid #ff0000;
 }
 
-.terms h2 {
+.terms h2, .terms-section h2 {
     color: #ff0101;
     font-size: 28px;
     margin-top: 35px;
@@ -186,7 +186,7 @@ ruby rp {
     transition: 0.3s;
 }
 
-.terms h2:hover {
+.terms h2:hover, .terms-section h2:hover {
     color: #000000;
 }
 
@@ -197,7 +197,7 @@ ruby rp {
     margin-bottom: 10px;
 }
 
-.terms p {
+.terms p, .terms-section p, .terms-card p {
     color: #000000;
     font-size: 18px;
     line-height: 1.9;
@@ -205,24 +205,23 @@ ruby rp {
     margin-bottom: 20px;
 }
 
-.terms ul {
+.terms ul, .terms-section ul {
     margin-left: 30px;
     margin-bottom: 25px;
 }
 
-.terms li {
+.terms li, .terms-section li, .terms-card li {
     color: #000000;
     font-size: 18px;
     line-height: 1.8;
     margin-bottom: 10px;
 }
 
-.terms li::marker {
+.terms li::marker, .terms-section li::marker {
     color: #ff0000;
 }
 
-.terms p:hover,
-.terms li:hover {
+.terms p:hover, .terms li:hover, .terms-card p:hover, .terms-card li:hover {
     color: #000;
     transition: 0.3s;
 }
@@ -301,10 +300,15 @@ ruby rp {
     text-align: center;
 }
 
-.contact h1 {
+.contact h1, .contact h2 {
     color: #ad0202;
     font-size: 40px;
     margin-bottom: 20px;
+}
+
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
 }
 
 .contact p {
@@ -314,13 +318,7 @@ ruby rp {
     margin-bottom: 35px;
 }
 
-.contact h2 {
-    color: #c50202;
-    font-size: 28px;
-    margin-bottom: 25px;
-}
-
-.contact a {
+.contact a, .contact-buttons a, .support-buttons a, .back-button {
     display: block;
     width: 320px;
     margin: 15px auto;
@@ -335,7 +333,7 @@ ruby rp {
     box-shadow: 0 5px 15px rgb(233, 2, 2);
 }
 
-.contact a:hover {
+.contact a:hover, .contact-buttons a:hover, .support-buttons a:hover, .back-button:hover {
     background: #000000;
     color: #e60a0a;
     transform: scale(1.05);
@@ -355,13 +353,13 @@ ruby rp {
     margin-bottom: 40px;
 }
 
-.cards {
+.cards, .support-options {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 25px;
 }
 
-.card {
+.card, .support-card, .contact-support, .support-hours, .requests, .direct-support, .agreement, .terms-card {
     background: linear-gradient(135deg, #17b8c4, #05628d, #000000);
     padding: 30px;
     border-radius: 18px;
@@ -369,18 +367,18 @@ ruby rp {
     transition: .3s;
 }
 
-.card:hover {
+.card:hover, .support-card:hover, .contact-support:hover, .support-hours:hover, .requests:hover, .direct-support:hover, .agreement:hover, .terms-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 15px 30px rgb(238, 0, 0);
 }
 
-.card h2 {
+.card h2, .support-card h2, .contact-support h2, .support-hours h2, .requests h2, .direct-support h2, .agreement h2, .terms-card h2 {
     color: #0e0c0c;
     font-size: 24px;
     margin-bottom: 15px;
 }
 
-.card p {
+.card p, .support-card p, .contact-support p, .support-hours p, .requests p, .direct-support p, .agreement p, .terms-card p {
     color: #fffdfd;
     font-size: 17px;
     line-height: 1.8;
@@ -440,7 +438,7 @@ ruby rp {
     margin: 8px 20px;
 }
 
-.course-card a {
+.course-card a, .support-options a, .telegram, .instagram, .email, .social-btn {
     display: inline-block;
     margin: 20px;
     padding: 12px 25px;
@@ -452,22 +450,18 @@ ruby rp {
     transition: .3s;
 }
 
-.course-card a:hover {
+.course-card a:hover, .support-options a:hover, .telegram:hover, .instagram:hover, .email:hover, .social-btn:hover {
     background: rgb(0, 0, 0);
     color: #ff0000;
 }
 
-button:hover {
+button:hover, form button:hover, .submit-btn:hover {
     background: rgb(17, 0, 255);
 }
 
 @keyframes fade {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 div {
@@ -475,8 +469,449 @@ div {
 }
 
 /* ============================================
-   Responsive - تصغير المقاسات للموبايل
-   نفس الترتيب والمكان، بس أحجام أصغر
+   Auth Pages (Login & Register)
+   ============================================ */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.auth-card {
+    background: linear-gradient(135deg, #000000dc, #05628d, #17b8c4);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.auth-card h1 {
+    color: #ff0000;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    color: #17b8c4;
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 14px 14px 45px;
+    border: 2px solid #17b8c4;
+    border-radius: 12px;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #ff0000;
+    box-shadow: 0 0 8px rgba(255,0,0,0.3);
+}
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #fff;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.forgot-password {
+    color: #17b8c4;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.forgot-password:hover {
+    color: #ff0000;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #ff0000;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: #000;
+    color: #ff0000;
+    transform: translateY(-2px);
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #fff;
+    font-size: 14px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(255,255,255,0.3);
+}
+
+.social-login {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.social-btn.google { background: #db4437; color: #fff; }
+.social-btn.facebook { background: #1877f2; color: #fff; }
+
+.social-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.auth-footer {
+    margin-top: 25px;
+    color: #fff;
+    font-size: 15px;
+}
+
+.auth-footer a {
+    color: #17b8c4;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.auth-footer a:hover {
+    color: #ff0000;
+}
+
+/* ============================================
+   Teacher Help & Teacher Support
+   ============================================ */
+.help-header, .support-header, .terms-header {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    padding: 45px 20px 25px;
+}
+
+.help-header h1, .support-header h1, .terms-header h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.help-header p, .support-header p, .terms-header p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.help-container, .support-container, .terms-container {
+    max-width: 900px;
+    margin: 20px auto 60px;
+    padding: 20px;
+}
+
+.help-box, .support-card, .contact-support, .support-hours, .requests, .direct-support {
+    background: rgb(255, 254, 254);
+    margin-bottom: 15px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgb(255, 0, 0);
+}
+
+.help-question {
+    width: 100%;
+    border: none;
+    background: rgb(5, 0, 0);
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #f70000;
+    transition: 0.3s;
+}
+
+.help-question:hover {
+    background: #f8f5f4;
+}
+
+.arrow {
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+.help-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    background: #050000;
+}
+
+.help-answer p {
+    padding: 0 20px 10px;
+    margin: 0;
+    line-height: 2;
+    color: #350153;
+}
+
+.help-answer ul {
+    padding: 0 40px 20px;
+    line-height: 2;
+    color: #64005f;
+}
+
+.help-box.active .help-answer {
+    max-height: 500px;
+}
+
+.help-box.active .arrow {
+    transform: rotate(180deg);
+}
+
+.support {
+    background: rgb(3, 3, 3);
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 18px;
+    margin-top: 30px;
+    box-shadow: 0 5px 20px rgb(234, 0, 255);
+}
+
+.support h2 {
+    color: #f01000;
+}
+
+.support p {
+    color: #ffffff;
+    line-height: 1.8;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #e00043;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #fa0000;
+    border-radius: 9px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #000000;
+    box-shadow: 0 0 5px rgb(111, 230, 0);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="file"] {
+    background: #ffffff;
+    cursor: pointer;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #000000;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #fdfdfc;
+    color: rgb(255, 3, 3);
+    transform: translateY(-2px);
+}
+
+/* Support buttons */
+.telegram { background: #229ED9; color: white; }
+.instagram { background: #E1306C; color: white; }
+.email { background: #3e0458; color: white; }
+
+.support-buttons a:hover, .contact-buttons a:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* Support hours */
+.support-hours strong {
+    font-size: 22px;
+    color: #9dff00;
+}
+
+.note {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Empty state */
+.empty {
+    background: #0071e2;
+    padding: 20px;
+    border-radius: 10px;
+    color: #e90101;
+}
+
+/* Request card */
+.request {
+    text-align: right;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.request h3 {
+    color: #44c508;
+}
+
+.request span {
+    font-weight: bold;
+    color: #d90606;
+}
+
+/* Agreement */
+.agreement {
+    background: #faf9fa;
+    border: 2px solid #ff0000;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.agreement h2 {
+    color: #ff0303;
+    border: none;
+    padding: 0;
+}
+
+.agreement p {
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.8;
+}
+
+.agreement-box {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    padding: 12px 20px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    color: #479e00;
+}
+
+/* Back button */
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: 30px auto 0;
+    padding: 12px 25px;
+    background: #e40000;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #000000;
+    color: rgb(223, 6, 6);
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* ============================================
+   Mobile Responsive
    ============================================ */
 @media (max-width: 768px) {
     body {
@@ -495,39 +930,34 @@ div {
         margin: 25px auto;
     }
 
-    nav {
+    nav, .nm, .vb, .ed, .bnn, .cvbb {
         padding: 10px 15px;
         gap: 10px;
-        flex-direction: column;
     }
 
-    nav a {
+    nav a, .nm a, .vb a, .ed a, .bnn a, .cvbb a {
         font-size: 14px;
         padding: 7px 12px;
         width: 100%;
         text-align: center;
     }
 
-    .features,
-    .baebe {
-        width: 92%;
+    .features, .baebe, .terms, .terms-card, .contact, .why-edzo, .courses, .dezo4, .help-container, .support-container, .terms-container, .support-card, .direct-support, .support-hours, .requests, .agreement, .auth-card {
+        width: 94%;
         margin: 30px auto;
-        padding: 18px;
+        padding: 20px;
     }
 
-    .features h2 {
-        font-size: 22px;
-        margin-bottom: 18px;
+    .features h2, .terms h1, .terms-card h1, .contact h1, .why-edzo h1, .courses h1, .dezo4 h1, .help-header h1, .support-header h1, .terms-header h1, .auth-card h1 {
+        font-size: 24px;
     }
 
-    .features h3 {
-        font-size: 17px;
-        margin-top: 14px;
+    .features h3, .terms h2, .terms-card h2, .contact h2, .card h2, .support-card h2, .direct-support h2, .support-hours h2, .requests h2, .agreement h2, .terms-section h2 {
+        font-size: 18px;
     }
 
-    .features p,
-    .baebe p {
-        font-size: 15px;
+    .features p, .baebe p, .terms p, .terms li, .terms-card p, .contact p, .card p, .course-card p, .help-header p, .support-header p, .terms-header p, .auth-subtitle, .intro, .description {
+        font-size: 14px;
     }
 
     .vnm {
@@ -539,49 +969,6 @@ div {
         font-size: 14px;
     }
 
-    .terms {
-        width: 94%;
-        margin: 35px auto;
-        padding: 20px;
-    }
-
-    .terms h1 {
-        font-size: 26px;
-        margin-bottom: 20px;
-        padding-bottom: 10px;
-    }
-
-    .terms h2 {
-        font-size: 19px;
-        margin-top: 22px;
-        padding-left: 10px;
-        border-left-width: 4px;
-    }
-
-    .terms h3 {
-        font-size: 16px;
-    }
-
-    .terms p,
-    .terms li {
-        font-size: 15px;
-        line-height: 1.7;
-    }
-
-    .dezo4 {
-        width: 94%;
-        margin: 30px auto;
-    }
-
-    .dezo4 h1 {
-        font-size: 24px;
-    }
-
-    .dezo4 > p {
-        font-size: 14px;
-        margin-bottom: 25px;
-    }
-
     .faq h2 {
         padding: 12px 15px;
         font-size: 16px;
@@ -590,79 +977,22 @@ div {
     .faq p {
         padding: 14px 15px;
         font-size: 14px;
-        line-height: 1.7;
     }
 
-    .contact {
-        width: 94%;
-        margin: 35px auto;
-        padding: 20px;
-    }
-
-    .contact h1 {
-        font-size: 24px;
-        margin-bottom: 12px;
-    }
-
-    .contact h2 {
-        font-size: 19px;
-        margin-bottom: 15px;
-    }
-
-    .contact p {
-        font-size: 14px;
-    }
-
-    .contact a {
+    .contact a, .contact-buttons a, .support-buttons a, .back-button, .social-btn, .course-card a, .support-options a, .telegram, .instagram, .email {
         width: 100%;
         max-width: 280px;
         padding: 12px;
         font-size: 15px;
+        margin: 10px auto;
     }
 
-    .why-edzo {
-        width: 94%;
-        margin: 35px auto;
-    }
-
-    .why-edzo h1 {
-        font-size: 26px;
-        margin-bottom: 22px;
-    }
-
-    .cards {
+    .cards, .support-options, .course-grid {
         gap: 15px;
     }
 
-    .card {
+    .card, .support-card, .contact-support, .support-hours, .requests, .direct-support, .agreement, .terms-card {
         padding: 18px;
-    }
-
-    .card h2 {
-        font-size: 18px;
-        margin-bottom: 10px;
-    }
-
-    .card p {
-        font-size: 14px;
-    }
-
-    .courses {
-        width: 94%;
-        margin: 35px auto;
-    }
-
-    .courses h1 {
-        font-size: 24px;
-    }
-
-    .courses > p {
-        font-size: 14px;
-        margin-bottom: 22px;
-    }
-
-    .course-grid {
-        gap: 15px;
     }
 
     .course-card img {
@@ -671,18 +1001,46 @@ div {
 
     .course-card h2 {
         font-size: 18px;
-        margin: 12px 0 6px;
-    }
-
-    .course-card p {
-        font-size: 13px;
-        margin: 6px 12px;
     }
 
     .course-card a {
         margin: 12px;
         padding: 9px 16px;
         font-size: 14px;
+    }
+
+    .help-question {
+        font-size: 16px;
+        padding: 17px;
+    }
+
+    .input-group input {
+        padding: 12px 12px 12px 40px;
+        font-size: 15px;
+    }
+
+    .auth-options {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .social-login {
+        flex-direction: column;
+    }
+
+    .agreement-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .support-options {
+        grid-template-columns: 1fr;
+    }
+
+    .support-buttons a, .contact-buttons a {
+        display: block;
+        margin: 10px 0;
     }
 }
 
@@ -696,2118 +1054,44 @@ div {
         height: 120px;
     }
 
-    nav {
+    nav, .nm, .vb, .ed, .bnn, .cvbb {
         gap: 8px;
         padding: 8px 10px;
     }
 
-    nav a {
+    nav a, .nm a, .vb a, .ed a, .bnn a, .cvbb a {
         font-size: 12px;
         padding: 6px 10px;
     }
 
-    .terms h1,
-    .contact h1,
-    .why-edzo h1,
-    .courses h1,
-    .dezo4 h1 {
+    .terms h1, .contact h1, .why-edzo h1, .courses h1, .dezo4 h1, .help-header h1, .support-header h1, .terms-header h1, .auth-card h1 {
         font-size: 20px;
     }
-}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #000000dc, #05628d, #17b8c4);
-            color: #000000;
-        }
-
-        /* Navigation */
-        .nm {
-            background: linear-gradient(135deg, #000000dc, #05628d, #17b8c4);
-            padding: 15px 30px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 25px;
-            flex-wrap: wrap;
-        }
-
-        .nm a {
-            text-decoration: none;
-            color: rgb(255, 255, 255);
-            font-weight: bold;
-            padding: 10px 18px;
-            border-radius: 8px;
-            transition: 0.3s;
-        }
-
-        .nm a:hover {
-            background-color: rgb(0, 0, 0);
-            color: #1E3A8A;
-        }
-
-        .nm a.active {
-            background-color: #000000;
-            color: rgb(235, 0, 0);
-        }
-
-        /* Main container */
-        .terms-container {
-            max-width: 1000px;
-            margin: 50px auto;
-            padding: 20px;
-        }
-
-        /* Main card */
-        .terms-card {
-            background: linear-gradient(135deg, #17b8c4, #05628d, #000000);
-            border-radius: 20px;
-            padding: 45px;
-            box-shadow: 0 10px 30px rgb(255, 0, 0);
-        }
-
-        /* Main title */
-        .terms-card h1 {
-            text-align: center;
-            color: #690062;
-            margin-bottom: 15px;
-            font-size: 35px;
-        }
-
-        .intro {
-            text-align: center;
-            font-size: 17px;
-            line-height: 1.8;
-            margin-bottom: 35px;
-            color: #ffffff;
-        }
-
-        /* Sections */
-        .terms-section {
-            margin-bottom: 30px;
-        }
-
-        .terms-section h2 {
-            color: #000000;
-            font-size: 23px;
-            border-left: 5px solid #ff2600;
-            padding-left: 12px;
-            margin-bottom: 12px;
-        }
-
-        .terms-section p {
-            line-height: 1.8;
-            color: #3af39d;
-        }
-
-        .terms-section ul {
-            line-height: 2;
-            padding-left: 25px;
-            color: #5bff7f;
-        }
-
-        .terms-section li {
-            margin-bottom: 5px;
-        }
-
-        /* Agreement box */
-        .agreement {
-            background: #faf9fa;
-            border: 2px solid #ff0000;
-            border-radius: 15px;
-            padding: 25px;
-            margin-top: 40px;
-            text-align: center;
-        }
-
-        .agreement h2 {
-            color: #ff0303;
-            border: none;
-            padding: 0;
-        }
-
-        .agreement p {
-            font-size: 17px;
-            font-weight: bold;
-            line-height: 1.8;
-        }
-
-        /* Back button */
-        .back-button {
-            display: block;
-            width: fit-content;
-            margin: 30px auto 0;
-            padding: 12px 25px;
-            background: #e40000;
-            color: rgb(0, 0, 0);
-            text-decoration: none;
-            border-radius: 10px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        .back-button:hover {
-            background: #000000;
-            color: rgb(223, 6, 6);
-            transform: translateY(-2px);
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            color: rgb(255, 253, 253);
-            padding: 25px;
-            font-size: 15px;
-        }
-
-        /* Mobile */
-        @media (max-width: 700px) {
-
-            nav {
-                gap: 10px;
-                padding: 12px;
-            }
-
-            nav a {
-                padding: 8px 10px;
-                font-size: 14px;
-            }
-
-            .terms-container {
-                margin: 25px auto;
-                padding: 12px;
-            }
-
-            .terms-card {
-                padding: 25px 20px;
-            }
-
-            .terms-card h1 {
-                font-size: 27px;
-            }
-
-            .terms-section h2 {
-                font-size: 20px;
-            }
-
-            .intro {
-                font-size: 15px;
-            }
-        }
-
-
-/* =========================
-   Edzo Teacher Help
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #000000, #05628d, #17b8c4);
-    color: #222;
-}
-
-
-/* =========================
-   Navigation
-========================= */
-
-.vb {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    padding: 15px 25px;
-    flex-wrap: wrap;
-}
-
-.vb a {
-    color: rgb(241, 237, 237);
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 15px;
-    border-radius: 8px;
-    transition: 0.3s;
-}
-
-.vb a:hover {
-    background-color: rgb(0, 0, 0);
-    color: #24024b;
-}
-
-.vb a.active {
-    background-color: #000000;
-    color: rgb(245, 0, 0);
-}
-
-
-/* =========================
-   Header
-========================= */
-
-.help-header {
-    text-align: center;
-    color: rgb(0, 0, 0);
-    padding: 45px 20px 25px;
-}
-
-.help-header h1 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.help-header p {
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Container
-========================= */
-
-.help-container {
-    max-width: 900px;
-    margin: 20px auto 60px;
-    padding: 20px;
-}
-
-
-/* =========================
-   Help Box
-========================= */
-
-.help-box {
-    background: rgb(255, 254, 254);
-    margin-bottom: 15px;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgb(255, 0, 0);
-}
-
-
-/* =========================
-   Question
-========================= */
-
-.help-question {
-    width: 100%;
-    border: none;
-    background: rgb(5, 0, 0);
-    padding: 20px;
-    font-size: 18px;
-    font-weight: bold;
-    text-align: right;
-    cursor: pointer;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    color: #f70000;
-
-    transition: 0.3s;
-}
-
-.help-question:hover {
-    background: #f8f5f4;
-}
-
-
-/* =========================
-   Arrow
-========================= */
-
-.arrow {
-    transition: 0.3s;
-    font-size: 20px;
-}
-
-
-/* =========================
-   Answer
-========================= */
-
-.help-answer {
-    max-height: 0;
-    overflow: hidden;
-
-    transition: max-height 0.4s ease;
-
-    background: #050000;
-}
-
-.help-answer p {
-    padding: 0 20px 10px;
-    margin: 0;
-
-    line-height: 2;
-    color: #350153;
-}
-
-.help-answer ul {
-    padding: 0 40px 20px;
-
-    line-height: 2;
-    color: #64005f;
-}
-
-
-/* =========================
-   Active
-========================= */
-
-.help-box.active .help-answer {
-    max-height: 500px;
-}
-
-.help-box.active .arrow {
-    transform: rotate(180deg);
-}
-
-
-/* =========================
-   Support
-========================= */
-
-.support {
-    background: rgb(3, 3, 3);
-
-    text-align: center;
-
-    padding: 35px 20px;
-
-    border-radius: 18px;
-
-    margin-top: 30px;
-
-    box-shadow: 0 5px 20px rgb(234, 0, 255);
-}
-
-.support h2 {
-    color: #f01000;
-}
-
-.support p {
-    color: #ffffff;
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Support Buttons
-========================= */
-
-.support a {
-    display: inline-block;
-
-    margin: 8px;
-
-    padding: 12px 22px;
-
-    border-radius: 10px;
-
-    text-decoration: none;
-
-    font-weight: bold;
-
-    transition: 0.3s;
-}
-
-.telegram {
-    background: #229ED9;
-    color: white;
-}
-
-.instagram {
-    background: #E1306C;
-    color: white;
-}
-
-.support a:hover {
-    transform: translateY(-3px);
-    opacity: 0.85;
-}
-
-
-/* =========================
-   Footer
-========================= */
-
-footer {
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 25px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Mobile
-========================= */
-
-@media (max-width: 600px) {
-
-    .help-header h1 {
-        font-size: 28px;
-    }
-
-    .help-header p {
-        font-size: 15px;
-    }
-
-    .help-container {
-        padding: 12px;
-    }
-
-    .help-question {
+    .features h2, .terms h2, .contact h2, .card h2, .support-card h2, .agreement h2, .terms-section h2 {
         font-size: 16px;
-        padding: 17px;
     }
 
-}
-
-/* =========================
-   Edzo Teacher Support
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #000000dc, #05628d, #17b8c4);
-
-    color: #ff0000;
-}
-
-
-/* =========================
-   Navigation
-========================= */
-
-nav {
-    display: flex;
-
-    justify-content: center;
-    align-items: center;
-
-    gap: 20px;
-
-    padding: 15px 25px;
-
-    flex-wrap: wrap;
-}
-
-
-.ed a {
-    color: white;
-
-    text-decoration: none;
-
-    font-weight: bold;
-
-    padding: 10px 15px;
-
-    border-radius: 8px;
-
-    transition: 0.3s;
-}
-
-
-.ed a:hover {
-    background-color: rgb(0, 0, 0);
-
-    color: #2c003d;
-}
-
-.ed a.active {
-    background-color: #000000;
-
-    color: rgb(243, 0, 0);
-}
-
-
-/* =========================
-   Header
-========================= */
-
-.support-header {
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 45px 20px 25px;
-}
-
-
-.support-header h1 {
-    font-size: 38px;
-
-    margin-bottom: 15px;
-}
-
-
-.support-header p {
-    font-size: 18px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Main Container
-========================= */
-
-.support-container {
-    max-width: 900px;
-
-    margin: 20px auto 60px;
-
-    padding: 20px;
-}
-
-
-/* =========================
-   Cards
-========================= */
-
-.support-card,
-.direct-support,
-.support-hours,
-.requests {
-
-    background: linear-gradient(135deg, #17b8c4, #05628d, #000000);
-
-    border-radius: 18px;
-
-    padding: 35px;
-
-    margin-bottom: 25px;
-
-    box-shadow:
-        0 5px 20px rgb(255, 0, 0);
-}
-
-
-.support-card h2,
-.direct-support h2,
-.support-hours h2,
-.requests h2 {
-
-    color: #000000;
-
-    margin-top: 0;
-}
-
-
-/* =========================
-   Description
-========================= */
-
-.description {
-
-    color: #df0000;
-
-    line-height: 1.8;
-
-    margin-bottom: 30px;
-}
-
-
-/* =========================
-   Form
-========================= */
-
-form {
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 10px;
-}
-
-
-label {
-
-    font-weight: bold;
-
-    color: #e00043;
-
-    margin-top: 10px;
-}
-
-
-input,
-select,
-textarea {
-
-    width: 100%;
-
-    padding: 13px;
-
-    border: 2px solid #fa0000;
-
-    border-radius: 9px;
-
-    font-size: 15px;
-
-    font-family: Arial, sans-serif;
-
-    outline: none;
-
-    transition: 0.3s;
-}
-
-
-input:focus,
-select:focus,
-textarea:focus {
-
-    border-color: #000000;
-
-    box-shadow:
-        0 0 5px rgb(111, 230, 0);
-}
-
-
-textarea {
-
-    resize: vertical;
-}
-
-
-/* =========================
-   File Input
-========================= */
-
-input[type="file"] {
-
-    background: #ffffff;
-
-    cursor: pointer;
-}
-
-
-/* =========================
-   Submit Button
-========================= */
-
-form button {
-
-    margin-top: 20px;
-
-    padding: 14px;
-
-    border: none;
-
-    border-radius: 10px;
-
-    background: #000000;
-
-    color: white;
-
-    font-size: 17px;
-
-    font-weight: bold;
-
-    cursor: pointer;
-
-    transition: 0.3s;
-}
-
-
-form button:hover {
-
-    background: #fdfdfc;
-
-    color: rgb(255, 3, 3);
-
-    transform: translateY(-2px);
-}
-
-
-/* =========================
-   Direct Support
-========================= */
-
-.direct-support {
-
-    text-align: center;
-}
-
-
-.direct-support p {
-
-    color: #ff0000;
-
-    line-height: 1.8;
-}
-
-
-.support-buttons {
-
-    margin-top: 25px;
-}
-
-
-.support-buttons a {
-
-    display: inline-block;
-
-    padding: 12px 22px;
-
-    margin: 7px;
-
-    border-radius: 10px;
-
-    text-decoration: none;
-
-    color: rgb(0, 0, 0);
-
-    font-weight: bold;
-
-    transition: 0.3s;
-}
-
-
-.support-buttons a:hover {
-
-    transform: translateY(-3px);
-
-    opacity: 0.85;
-}
-
-
-.telegram {
-
-    background: #229ED9;
-}
-
-
-.instagram {
-
-    background: #E1306C;
-}
-
-
-.email {
-
-    background: #3e0458;
-}
-
-
-/* =========================
-   Support Hours
-========================= */
-
-.support-hours {
-
-    text-align: center;
-}
-
-
-.support-hours p {
-
-    color: #fffbfb;
-
-    line-height: 1.8;
-}
-
-
-.support-hours strong {
-
-    font-size: 22px;
-
-    color: #9dff00;
-}
-
-
-.note {
-
-    font-size: 13px;
-
-    margin-top: 15px;
-}
-
-
-/* =========================
-   Requests
-========================= */
-
-.requests {
-
-    text-align: center;
-}
-
-
-.empty {
-
-    background: #0071e2;
-
-    padding: 20px;
-
-    border-radius: 10px;
-
-    color: #e90101;
-}
-
-
-/* =========================
-   Future Request
-========================= */
-
-.request {
-
-    text-align: right;
-
-    background: #f8fafc;
-
-    padding: 20px;
-
-    border-radius: 10px;
-
-    margin-top: 15px;
-}
-
-
-.request h3 {
-
-    color: #44c508;
-}
-
-
-.request span {
-
-    font-weight: bold;
-
-    color: #d90606;
-}
-
-
-/* =========================
-   Footer
-========================= */
-
-footer {
-
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 25px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Mobile
-========================= */
-
-@media (max-width: 600px) {
-
-    .support-header h1 {
-
-        font-size: 28px;
+    .features p, .baebe p, .terms p, .contact p, .card p, .course-card p, .help-header p, .support-header p, .terms-header p, .auth-subtitle {
+        font-size: 13px;
     }
 
-
-    .support-header p {
-
-        font-size: 15px;
-    }
-
-
-    .support-container {
-
-        padding: 12px;
-    }
-
-
-    .support-card,
-    .direct-support,
-    .support-hours,
-    .requests {
-
-        padding: 25px 18px;
-    }
-
-
-    .support-buttons a {
-
-        display: block;
-
-        margin: 10px 0;
-    }
-
-}
-
-/* =========================
-   Edzo Student Terms
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-
-.nnm {
-    margin: 0;
-
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #000000dc, #05628d, #17b8c4);
-    color: #fd0000;
-}
-
-
-/* =========================
-   Navigation
-========================= */
-
-.bnn {
-    display: flex;
-
-    justify-content: center;
-    align-items: center;
-
-    gap: 20px;
-
-    padding: 15px 25px;
-
-    flex-wrap: wrap;
-}
-
-
-.bnn a {
-    color: white;
-
-    text-decoration: none;
-
-    font-weight: bold;
-
-    padding: 10px 15px;
-
-    border-radius: 8px;
-
-    transition: 0.3s;
-}
-
-
-.bnn a:hover {
-    background-color: rgb(0, 0, 0);
-
-    color: #ff0000;
-}
-
-
-.bnn a.active {
-    background-color: #030003;
-
-    color: rgb(45, 1, 49);
-}
-
-
-/* =========================
-   Header
-========================= */
-
-.terms-header {
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 50px 20px 30px;
-}
-
-
-.terms-header h1 {
-    font-size: 38px;
-
-    margin-bottom: 15px;
-}
-
-
-.terms-header p {
-    font-size: 18px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Container
-========================= */
-
-.terms-container {
-    max-width: 950px;
-
-    margin: 20px auto 60px;
-
-    padding: 20px;
-}
-
-
-/* =========================
-   Terms Cards
-========================= */
-
-.terms-card {
-
-    background: linear-gradient(135deg, #17b8c4, #05628d, #000000);
-
-    padding: 30px;
-
-    margin-bottom: 20px;
-
-    border-radius: 16px;
-
-    box-shadow:
-        0 5px 20px rgb(234, 0, 255);
-
-    transition: 0.3s;
-}
-
-
-.terms-card:hover {
-
-    transform: translateY(-3px);
-}
-
-
-.terms-card h2 {
-
-    color: #eb4a00;
-
-    margin-top: 0;
-
-    margin-bottom: 15px;
-
-    font-size: 23px;
-}
-
-
-.terms-card p {
-
-    color: #ff0000;
-
-    line-height: 1.9;
-
-    font-size: 16px;
-}
-
-
-.terms-card ul {
-
-    color: #0b0c0b;
-
-    line-height: 2;
-
-    padding-right: 25px;
-}
-
-
-.terms-card li {
-
-    margin-bottom: 5px;
-}
-
-
-/* =========================
-   Agreement
-========================= */
-
-.agreement {
-
-    background: linear-gradient(135deg, #17b8c4, #05628d, #000000);
-
-    text-align: center;
-
-    padding: 35px;
-
-    border-radius: 18px;
-
-    box-shadow:
-        0 5px 20px rgb(255, 0, 0);
-
-    margin-top: 30px;
-}
-
-
-.agreement h2 {
-
-    color: #ff0000;
-
-    margin-top: 0;
-}
-
-
-.agreement p {
-
-    color: #1d0303;
-
-    line-height: 1.9;
-
-    max-width: 750px;
-
-    margin: 15px auto 25px;
-}
-
-
-.agreement-box {
-
-    display: inline-flex;
-
-    gap: 10px;
-
-    align-items: center;
-
-    padding: 12px 20px;
-
-    background: #f1f5f9;
-
-    border-radius: 10px;
-
-    color: #479e00;
-}
-
-
-/* =========================
-   Footer
-========================= */
-
-footer {
-
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 25px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Mobile
-========================= */
-
-@media (max-width: 600px) {
-
-    .terms-header h1 {
-
-        font-size: 28px;
-    }
-
-
-    .terms-header p {
-
-        font-size: 15px;
-    }
-
-
-    .terms-container {
-
-        padding: 12px;
-    }
-
-
-    .terms-card {
-
-        padding: 22px 18px;
-    }
-
-
-    .terms-card h2 {
-
-        font-size: 20px;
-    }
-
-
-    .terms-card p,
-    .terms-card li {
-
-        font-size: 15px;
-    }
-
-
-    .agreement {
-
-        padding: 25px 18px;
-    }
-
-}
-
-
-/* =========================
-   Edzo Student Support
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-
-body {
-    margin: 0;
-
-    font-family: Arial, sans-serif;
-
-    background: linear-gradient(135deg, #000000dc, #05628d, #17b8c4);
-
-    color: #ff0000;
-}
-
-
-/* =========================
-   Navigation
-========================= */
-
-nav {
-    display: flex;
-
-    justify-content: center;
-    align-items: center;
-
-    gap: 20px;
-
-    padding: 15px 25px;
-
-    flex-wrap: wrap;
-}
-
-
-.cvbb a {
-    color: white;
-
-    text-decoration: none;
-
-    font-weight: bold;
-
-    padding: 10px 15px;
-
-    border-radius: 8px;
-
-    transition: 0.3s;
-}
-
-
-.cvbb a:hover {
-    background-color: rgb(5, 4, 4);
-
-    color: #c300ff;
-}
-
-
-.cvbb a.active {
-    background-color: #000000;
-
-    color: rgb(4, 42, 255);
-}
-
-
-/* =========================
-   Header
-========================= */
-
-.support-header {
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 50px 20px 30px;
-}
-
-
-.support-header h1 {
-    font-size: 38px;
-
-    margin-bottom: 15px;
-}
-
-
-.support-header p {
-    font-size: 18px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Container
-========================= */
-
-.support-container {
-    max-width: 950px;
-
-    margin: 20px auto 60px;
-
-    padding: 20px;
-}
-
-
-/* =========================
-   Cards
-========================= */
-
-.support-card,
-.contact-support,
-.support-hours {
-
-    background: rgb(0, 0, 0);
-
-    padding: 35px;
-
-    margin-bottom: 25px;
-
-    border-radius: 18px;
-
-    box-shadow:
-        0 5px 20px rgba(43, 255, 0, 0.986);
-}
-
-
-.support-card h2,
-.contact-support h2,
-.support-hours h2 {
-
-    color: #f53900;
-
-    margin-top: 0;
-}
-
-
-.description {
-
-    color: #df0000;
-
-    line-height: 1.8;
-
-    margin-bottom: 25px;
-}
-
-
-/* =========================
-   Support Options
-========================= */
-
-.support-options {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(2, 1fr);
-
-    gap: 15px;
-}
-
-
-.support-option {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 15px;
-
-    padding: 18px;
-    
-    background: linear-gradient(135deg, #f7f4f4dc, #fd0037, #ff00aa);
-
-    border: 2px solid transparent;
-
-    border-radius: 12px;
-
-    text-decoration: none;
-
-    color: #000000;
-
-    transition: 0.3s;
-}
-
-
-.support-option:hover {
-
-    border-color: #ff4800;
-
-    background: #66ff00;
-
-    transform: translateY(-3px);
-}
-
-
-.support-option > span {
-
-    font-size: 32px;
-}
-
-
-.support-option h3 {
-
-    margin: 0 0 5px;
-
-    color: #000000;
-}
-
-
-.support-option p {
-
-    margin: 0;
-
-    color: #000000;
-
-    font-size: 14px;
-
-    line-height: 1.5;
-}
-
-
-/* =========================
-   Form
-========================= */
-
-form {
-
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 10px;
-}
-
-
-label {
-
-    font-weight: bold;
-
-    color: #fc0000;
-
-    margin-top: 10px;
-}
-
-
-input,
-select,
-textarea {
-
-    width: 100%;
-
-    padding: 13px;
-
-    border: 2px solid #ddd;
-
-    border-radius: 9px;
-
-    font-size: 15px;
-
-    font-family: Arial, sans-serif;
-
-    outline: none;
-
-    transition: 0.3s;
-}
-
-
-input:focus,
-select:focus,
-textarea:focus {
-
-    border-color: #ff0000;
-
-    box-shadow:
-        0 0 5px rgb(252, 0, 0);
-}
-
-
-textarea {
-
-    resize: vertical;
-}
-
-
-/* =========================
-   File
-========================= */
-
-input[type="file"] {
-
-    background: #ffffff;
-
-    cursor: pointer;
-}
-
-
-/* =========================
-   Submit Button
-========================= */
-
-form button {
-
-    margin-top: 20px;
-
-    padding: 14px;
-
-    border: none;
-
-    border-radius: 10px;
-
-    background: #ff0000;
-
-    color: white;
-
-    font-size: 17px;
-
-    font-weight: bold;
-
-    cursor: pointer;
-
-    transition: 0.3s;
-}
-
-
-form button:hover {
-
-    background: #fcfafa;
-
-    color: rgb(255, 2, 2);
-
-    transform: translateY(-2px);
-}
-
-
-/* =========================
-   Direct Contact
-========================= */
-
-.contact-support {
-
-    text-align: center;
-}
-
-
-.contact-support p {
-
-    color: #f70000;
-
-    line-height: 1.8;
-}
-
-
-.contact-buttons {
-
-    margin-top: 25px;
-}
-
-
-.contact-buttons a {
-
-    display: inline-block;
-
-    padding: 12px 22px;
-
-    margin: 7px;
-
-    border-radius: 10px;
-
-    text-decoration: none;
-
-    color: rgb(0, 0, 0);
-
-    font-weight: bold;
-
-    transition: 0.3s;
-}
-
-
-.contact-buttons a:hover {
-
-    transform: translateY(-3px);
-
-    opacity: 0.85;
-}
-
-
-.telegram {
-
-    background: #229ED9;
-}
-
-
-.instagram {
-
-    background: #E1306C;
-}
-
-
-.email {
-
-    background: #1E3A8A;
-}
-
-
-/* =========================
-   Support Hours
-========================= */
-
-.support-hours {
-
-    text-align: center;
-}
-
-
-.support-hours p {
-
-    color: #e70303;
-
-    line-height: 1.8;
-}
-
-
-.support-hours strong {
-
-    font-size: 22px;
-
-    color: #026846;
-}
-
-
-.note {
-
-    font-size: 13px;
-
-    margin-top: 15px;
-}
-
-
-/* =========================
-   Footer
-========================= */
-
-footer {
-
-    text-align: center;
-
-    color: rgb(0, 0, 0);
-
-    padding: 25px;
-
-    line-height: 1.8;
-}
-
-
-/* =========================
-   Mobile
-========================= */
-
-@media (max-width: 600px) {
-
-    .support-header h1 {
-
-        font-size: 28px;
-    }
-
-
-    .support-header p {
-
-        font-size: 15px;
-    }
-
-
-    .support-container {
-
-        padding: 12px;
-    }
-
-
-    .support-card,
-    .contact-support,
-    .support-hours {
-
-        padding: 25px 18px;
-    }
-
-
-    .support-options {
-
-        grid-template-columns: 1fr;
-    }
-
-
-    .contact-buttons a {
-
-        display: block;
-
-        margin: 10px 0;
-    }
-
-}
-
- شلون ما ينعرض بلابتوب اريده نفسه ينعرض للتلفون بس شبكل اصغر للتلفون يعني شي مرتب اريدك سوي تمام
-
-
-/* =========================================================
-   EDZO - FINAL RESPONSIVE FIX
-   الكمبيوتر يبقى مثل ما هو
-   الهاتف يصغر ويرتب العناصر بدون تخريب التصميم
-   ========================================================= */
-
-html {
-    width: 100%;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
-
-@media (max-width: 768px) {
-
-    body {
-        width: 100%;
-        max-width: 100%;
-        padding: 12px;
-        overflow-x: hidden;
-    }
-
-    nav,
-    .nm,
-    .vb,
-    .ed,
-    .bnn,
-    .cvbb {
-        width: 100%;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
+    .contact a, .back-button, .social-btn, .course-card a, .telegram, .instagram, .email {
+        font-size: 14px;
         padding: 10px;
     }
 
-    nav a,
-    .nm a,
-    .vb a,
-    .ed a,
-    .bnn a,
-    .cvbb a {
-        font-size: 13px;
-        padding: 8px 11px;
-        white-space: nowrap;
-    }
-
-    .container,
-    .features,
-    .baebe,
-    .terms,
-    .dezo4,
-    .contact,
-    .why-edzo,
-    .courses,
-    .terms-container,
-    .help-container,
-    .support-container {
-        width: 100%;
-        max-width: 100%;
-        margin: 25px auto;
-        padding: 18px;
-    }
-
-    div > a img {
-        width: 150px;
-        height: 150px;
-        margin: 12px auto;
-    }
-
-    hr {
-        height: 6px;
-        margin: 20px auto;
-    }
-
-    .features h2,
-    .terms-card h1,
-    .terms h1,
-    .contact h1,
-    .why-edzo h1,
-    .courses h1,
-    .dezo4 h1,
-    .help-header h1,
-    .support-header h1,
-    .terms-header h1 {
-        font-size: 25px;
-        line-height: 1.4;
-    }
-
-    .features h3,
-    .terms h2,
-    .terms-section h2,
-    .terms-card h2,
-    .contact h2,
-    .card h2,
-    .course-card h2,
-    .faq h2,
-    .support-card h2,
-    .direct-support h2,
-    .support-hours h2,
-    .requests h2 {
-        font-size: 18px;
-    }
-
-    .features p,
-    .baebe p,
-    .terms p,
-    .terms li,
-    .terms-section p,
-    .terms-section li,
-    .terms-card p,
-    .terms-card li,
-    .contact p,
-    .card p,
-    .course-card p,
-    .dezo4 > p,
-    .faq p,
-    .help-header p,
-    .support-header p,
-    .description,
-    .support-hours p,
-    .contact-support p {
-        font-size: 14px;
-        line-height: 1.8;
-    }
-
-    .cards,
-    .course-grid,
-    .support-options {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    .card,
-    .course-card,
-    .support-card,
-    .direct-support,
-    .support-hours,
-    .requests,
-    .terms-card {
-        width: 100%;
-        padding: 18px;
-        margin-bottom: 15px;
-    }
-
-    .course-card img {
-        width: 100%;
-        height: 170px;
-        object-fit: cover;
-    }
-
-    .course-card a {
-        margin: 12px;
-        padding: 9px 16px;
-        font-size: 14px;
-    }
-
-    .contact a,
-    .contact-buttons a,
-    .support-buttons a {
-        width: 100%;
-        max-width: 280px;
-        margin: 8px auto;
-        font-size: 14px;
-    }
-
-    .help-box {
-        width: 100%;
+    .submit-btn {
+        font-size: 16px;
+        padding: 12px;
     }
 
     .help-question {
-        font-size: 15px;
-        padding: 15px;
-    }
-
-    .help-answer p,
-    .help-answer ul {
         font-size: 14px;
-        line-height: 1.8;
-    }
-
-    input,
-    select,
-    textarea,
-    form button {
-        width: 100%;
-        font-size: 14px;
-    }
-
-    .support-option {
-        width: 100%;
-        padding: 15px;
-    }
-
-    .support-option > span {
-        font-size: 25px;
-    }
-
-    .support-option h3 {
-        font-size: 16px;
-    }
-
-    .support-option p {
-        font-size: 13px;
-    }
-
-    .agreement {
-        width: 100%;
-        padding: 20px 15px;
-    }
-
-    .agreement p {
-        font-size: 14px;
-    }
-
-    footer {
-        font-size: 13px;
-        padding: 18px 10px;
-    }
-}
-
-/* شاشات الموبايل الصغيرة جداً */
-@media (max-width: 480px) {
-
-    body {
-        padding: 8px;
-    }
-
-    nav,
-    .nm,
-    .vb,
-    .ed,
-    .bnn,
-    .cvbb {
-        gap: 5px;
-        padding: 7px;
-    }
-
-    nav a,
-    .nm a,
-    .vb a,
-    .ed a,
-    .bnn a,
-    .cvbb a {
-        font-size: 11px;
-        padding: 6px 8px;
-    }
-
-    div > a img {
-        width: 115px;
-        height: 115px;
-    }
-
-    .container,
-    .features,
-    .baebe,
-    .terms,
-    .dezo4,
-    .contact,
-    .why-edzo,
-    .courses,
-    .terms-container,
-    .help-container,
-    .support-container {
-        padding: 12px;
-        margin: 18px auto;
-    }
-
-    .features h2,
-    .terms-card h1,
-    .terms h1,
-    .contact h1,
-    .why-edzo h1,
-    .courses h1,
-    .dezo4 h1,
-    .help-header h1,
-    .support-header h1,
-    .terms-header h1 {
-        font-size: 21px;
-    }
-
-    .features h3,
-    .terms h2,
-    .terms-section h2,
-    .terms-card h2,
-    .contact h2,
-    .card h2,
-    .course-card h2,
-    .faq h2,
-    .support-card h2,
-    .direct-support h2,
-    .support-hours h2,
-    .requests h2 {
-        font-size: 16px;
-    }
-
-    .features p,
-    .baebe p,
-    .terms p,
-    .terms li,
-    .terms-section p,
-    .terms-section li,
-    .terms-card p,
-    .terms-card li,
-    .contact p,
-    .card p,
-    .course-card p,
-    .dezo4 > p,
-    .faq p,
-    .help-header p,
-    .support-header p,
-    .description,
-    .support-hours p,
-    .contact-support p {
-        font-size: 13px;
-        line-height: 1.7;
-    }
-
-    .card,
-    .course-card,
-    .support-card,
-    .direct-support,
-    .support-hours,
-    .requests,
-    .terms-card {
         padding: 14px;
     }
 
-    .course-card img {
-        height: 140px;
-    }
-
-    .contact a,
-    .contact-buttons a,
-    .support-buttons a {
-        max-width: 100%;
-        font-size: 13px;
-    }
-}
-
-/* منع أي عنصر عريض من تخريب عرض الهاتف */
-@media (max-width: 768px) {
-    table,
-    pre,
-    iframe,
-    video {
-        max-width: 100%;
-    }
-
-    * {
-        max-width: 100%;
+    .support-card, .contact-support, .support-hours, .requests, .direct-support, .agreement, .terms-card, .auth-card {
+        padding: 15px;
     }
 }
